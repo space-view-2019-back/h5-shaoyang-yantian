@@ -1,0 +1,73 @@
+// Table
+
+.n-data-table {
+  .n-data-table-wrapper {
+    border: 0 !important;
+  }
+
+  .n-data-table-td {
+    padding: 0 !important;
+  }
+
+  .n-data-table-table,
+  .n-data-table-thead,
+  .n-data-table-th {
+    height: 32px;
+    color: #99b3c8;
+    background-color: rgba($color: #0b2441, $alpha: 0.7) !important;
+  }
+
+  .n-data-table-th {
+    padding: 0 !important;
+    text-align: center;
+  }
+
+  .n-data-table-tr--striped {
+    background-color: rgba($color: #000000, $alpha: 0) !important;
+    background-image: url(../assets/table-script.png);
+    background-size: 100% 100%;
+    height: 32px;
+
+    .n-data-table-td {
+      color: #99b3c8;
+      background-color: rgba($color: #000000, $alpha: 0) !important;
+      background-size: cover;
+    }
+  }
+
+  .n-data-table-tr {
+    height: 32px;
+    border: 0 !important;
+    background-color: rgba($color: #000000, $alpha: 0) !important;
+
+    .n-data-table-td {
+      color: #99b3c8;
+      background-color: rgba($color: #000000, $alpha: 0) !important;
+    }
+
+    &:hover {
+      background-image: url(../assets/table-script-hover.png);
+      background-size: 100% 100%;
+    }
+
+    td,
+    th {
+      border: 0 !important;
+    }
+  }
+
+  .n-data-table-thead {
+    .n-data-table-tr {
+      &:hover {
+        background: rgba($color: #0b2441, $alpha: 0.7) !important;
+      }
+    }
+  }
+
+  // .n-data-table-tr {
+  //   &:hover {
+  //     background-color: rgba($color: #0b2441, $alpha: 0.7) !important;
+  //     background-size: 100% 100%;
+  //   }
+  // }
+}

@@ -1,0 +1,44 @@
+.n-dialog {
+	background-color: #14224a;
+	.n-dialog__title {
+		color: #fff;
+	}
+	.n-base-close {
+		color: #fff;
+	}
+	.n-button {
+		border-radius: 0;
+		background: #0b3166 !important;
+		.n-button__border {
+			border: 1px solid #165aa1;
+		}
+		.n-button__content {
+			color: #fff;
+		}
+		.n-button__state-border {
+			display: none;
+		}
+	}
+}
+
+.water-monitor {
+	.title {
+		.content {
+			padding-right: 50px;
+		}
+	}
+
+	thead {
+		background-color: #0f274a;
+		.vxe-header--row {
+			&:nth-child(1) {
+				.vxe-header--column {
+					&:nth-child(3) {
+						border-right: 1px solid #153d70;
+						border-bottom: 0 !important;
+					}
+				}
+			}
+		}
+	}
+}

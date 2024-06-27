@@ -1,0 +1,200 @@
+@media screen and (max-width: 1899px) {
+	#app {
+		.ecology {
+			.siteType,
+			.data-type,
+			.atmosphereParams,
+			.report {
+				width: 100%;
+				height: auto;
+			}
+
+			.tool-bar {
+				width: 140px;
+				.textLen {
+					font-size: 12px;
+					transform: scale(0.9);
+				}
+				.check-box {
+					margin-bottom: 3px;
+				}
+				.content button {
+					width: 80% !important;
+					height: 40px;
+					.text {
+						font-size: 12px;
+						transform: scale(0.9);
+					}
+				}
+			}
+		}
+
+		.water {
+			.tool-bar {
+				width: 115px;
+				.region,
+				.parameter,
+				.location,
+				.report {
+					width: 100%;
+				}
+
+				.content .content {
+					width: 85px;
+					button {
+						margin-bottom: 6px;
+						height: 35px;
+						width: 100% !important;
+					}
+				}
+			}
+		}
+
+		.air {
+			.region {
+				width: 105px;
+				height: auto;
+			}
+			.atmosphereParams {
+				width: 105px;
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 1400px) {
+	#app {
+		.ecology {
+			.tool-bar {
+				width: 150px !important;
+				.textLen {
+					font-size: 12px;
+					transform: scale(0.8);
+				}
+				.content button {
+					width: 80% !important;
+					height: 40px;
+					.text {
+						font-size: 12px;
+						transform: scale(0.8);
+					}
+				}
+			}
+			.siteType,
+			.data-type,
+			.atmosphereParams,
+			.report {
+				width: 100%;
+				height: auto;
+			}
+		}
+
+		.water {
+			.tool-bar {
+				width: 120px;
+				.content {
+					button {
+						height: 35px;
+						width: 100% !important;
+						margin-bottom: 6px;
+					}
+				}
+				.content .content {
+					width: 100px;
+					button {
+						margin-bottom: 6px;
+						height: 35px;
+						width: 100% !important;
+					}
+				}
+				.textLen {
+					font-size: 12px;
+					transform: scale(0.8);
+					margin-left: 0;
+				}
+				.text {
+					transform: scale(0.9);
+				}
+			}
+		}
+
+		.air {
+			.tool-bar {
+				.content {
+					button {
+						width: 80% !important;
+						margin-top: 2px;
+						margin-bottom: 6px;
+					}
+				}
+
+				.region,
+				.atmosphereParams {
+					width: 100%;
+					.content {
+						button {
+							width: 80% !important;
+							margin-bottom: 7px;
+						}
+					}
+				}
+			}
+		}
+	}
+
+	.tool-bar {
+		width: 130px !important;
+	}
+	.home {
+		.content {
+			height: 60% !important;
+			.link {
+				height: 62% !important;
+			}
+		}
+	}
+
+	.login {
+		.account-number {
+			top: 5px !important;
+		}
+		.pass-word {
+			top: 78px !important;
+		}
+	}
+
+	.parameter-index {
+		.btns {
+			.btn.type,
+			.btn.index {
+				width: 130px !important;
+			}
+			.btn.date {
+				width: 400px !important;
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 1200px) {
+	#app {
+		.ecology {
+			.tool-bar {
+				width: 170px !important;
+
+				.atmosphereParams {
+					height: 200px;
+					button {
+						height: 50px;
+					}
+				}
+				.report {
+					height: 80px;
+					button {
+						height: 50px;
+					}
+				}
+			}
+		}
+	}
+}

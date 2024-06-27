@@ -1,0 +1,205 @@
+.n-date-panel-weekdays {
+	border-bottom: 1px solid #1b3041 !important;
+}
+
+.n-date-panel-actions {
+	border-top: 1px solid #1b3041 !important;
+}
+
+.n-date-panel-weekdays__day {
+	color: #dadde0 !important;
+}
+
+// 时间控件更改
+.n-date-panel-header {
+	border-bottom: 1px solid #1b3041 !important;
+
+	.n-input {
+		background-color: rgba($color: #041c2e, $alpha: 0.3);
+		border: 1px solid #7a8085;
+
+		&:focus {
+			border: 1px solid #7a8085 !important;
+		}
+	}
+
+	.n-input--focus {
+		border: 1px solid #7a8085 !important;
+
+		.n-input__state-border {
+			box-shadow: none !important;
+		}
+	}
+}
+
+.n-input {
+	background-color: rgba($color: #041c2e, $alpha: 0.3);
+
+	input {
+		color: #fff !important;
+	}
+
+	.n-input__border {
+		border: 0 !important;
+	}
+
+	.n-input__state-border {
+		border: 0 !important;
+	}
+}
+
+.n-date-panel {
+	background-color: #0e2033;
+
+	.n-time-picker {
+		.n-button {
+			color: #fff !important;
+		}
+	}
+
+	.n-date-panel__vertical-divider {
+		background-color: transparent;
+	}
+
+	.n-date-panel-date.n-date-panel-date--excluded {
+		color: #435562 !important;
+	}
+
+	.n-date-panel-date {
+		color: #fff !important;
+
+		&:hover {
+			background-color: #178cf7 !important;
+		}
+	}
+
+	.n-date-panel-date--start {
+		color: #1890fe !important;
+	}
+
+	.n-date-panel-date--end {
+		color: #1890fe !important;
+	}
+
+	.n-date-panel-date--covered {
+		&::before {
+			background-color: #335166 !important;
+		}
+	}
+
+	.v-binder-follower-content {
+		.n-time-picker-panel {
+			background-color: rgba(4, 28, 46, 1);
+
+			.n-time-picker-actions__confirm {
+				background-color: #0e2033 !important;
+			}
+		}
+
+		.n-time-picker-col__item {
+			color: #a7b0b6 !important;
+
+			&:hover {
+				&::before {
+					background-color: rgba(255, 255, 255, 0.04) !important;
+				}
+			}
+		}
+	}
+
+	.n-time-picker-col__item.n-time-picker-col__item--active {
+		background-color: #0e2033 !important;
+
+		&:hover {
+			border: 0;
+		}
+
+		&::before {
+			background-color: rgba(255, 255, 255, 0.04) !important;
+
+			&:hover {
+				border: 0;
+			}
+		}
+
+		.n-button__border {
+			border: 0;
+		}
+	}
+
+	// 按钮样式
+	.n-date-panel-actions {
+		button {
+			color: #fff;
+			background-color: rgba($color: #000, $alpha: 0.3) !important;
+
+			&:hover {
+				color: #fff;
+				border: 0;
+			}
+		}
+	}
+
+	.n-button {
+		&:hover {
+			.n-button__state-border {
+				border: 0 !important;
+			}
+		}
+	}
+
+	.n-button--primary-type {
+		.n-button__border {
+			border: 1px solid #fff !important;
+		}
+	}
+
+	.n-input--disabled {
+		background-color: rgba($color: #000, $alpha: 0.3) !important;
+	}
+}
+
+.n-date-panel-date.n-date-panel-date--selected {
+	color: #000 !important;
+}
+
+.n-date-panel-date.n-date-panel-date--selected::after {
+	background-color: #1890ff !important;
+}
+
+.n-date-panel-date.n-date-panel-date--start {
+	color: #188ffd !important;
+
+	&::after {
+		border: 1px solid #188ffd;
+		background-color: #182e3e !important;
+	}
+}
+
+.n-date-panel-month-calendar__picker-col-item {
+	color: #fff !important;
+
+	&:hover {
+		&::before {
+			background-color: #177ddc !important;
+		}
+	}
+}
+
+.n-date-panel-month-calendar__picker-col-item--selected {
+	&::before {
+		background-color: #177ddc !important;
+	}
+}
+
+.n-input--focus {
+	background-color: rgba($color: #000000, $alpha: 0.3) !important;
+}
+
+.n-date-panel-month__text {
+	color: #ffff !important;
+	&:hover {
+		color: #ffff !important;
+    background-color: transparent !important;
+	}
+}

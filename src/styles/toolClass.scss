@@ -1,0 +1,130 @@
+// 全局禁用类
+.prohibit {
+	position: relative;
+	opacity: 0.3 !important;
+	cursor: no-drop !important;
+
+	&::after {
+		position: absolute;
+		top: 0;
+		left: 0;
+		content: '';
+		display: inline-block;
+		width: 105%;
+		height: 105%;
+	}
+}
+
+// 不换行
+.textLen {
+	white-space: nowrap;
+	word-break: keep-all;
+}
+
+// 隐藏
+.hide {
+	position: relative;
+	height: 0;
+	overflow: hidden;
+	opacity: 0;
+}
+
+.no-select {
+	user-select: none;
+}
+
+// 容器滚动条样式
+.scrollbar {
+	&::-webkit-scrollbar {
+		width: 10px;
+		height: 10px;
+		background: rgba(11, 29, 58, 0.9);
+	}
+
+	&::-webkit-scrollbar-thumb {
+		border-radius: 10px;
+		background-color: #475a7a;
+	}
+}
+
+// 文字超出省略号
+.text-overflow {
+	width: 100%;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	-o-text-overflow: ellipsis;
+}
+
+// loading
+.loading {
+	position: relative;
+	&::after {
+		position: absolute;
+		content: '';
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background-color: rgba(0, 0, 0, 0.2);
+	}
+
+	&::before {
+		position: absolute;
+		content: '';
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		width: 30px;
+		height: 30px;
+		animation: fadenum 1.4s infinite linear;
+		transform-origin: center center;
+		background-image: url(@/assets/images/loading.png);
+		background-size: cover;
+	}
+}
+
+@keyframes fadenum {
+	0% {
+		transform: translate(-50%, -50%) rotate(0deg);
+	}
+	100% {
+		transform: translate(-50%, -50%) rotate(360deg);
+	}
+}
+
+.mr5 {
+	margin-right: 5;
+}
+.f11 {
+	font-size: 12px;
+	transform: scale(0.9);
+}
+
+// @media (max-width: 1700px) {
+//   .s-width {
+//     transform: scale(1.4);
+//   }
+
+//   .n-width {
+//     transform: scale(1);
+//   }
+
+//   .s-text {
+//     transform: scale(0.8);
+//   }
+// }
+
+// @media (max-width: 1200px) {
+//   .s-width {
+//     transform: scale(1.6);
+//   }
+
+//   .n-width {
+//     transform: scale(1);
+//   }
+
+//   .s-text {
+//     transform: scale(0.6);
+//   }
+// }

@@ -1,0 +1,171 @@
+.n-checkbox .n-checkbox__label {
+	color: white;
+	font-size: 12px;
+}
+.n-checkbox .n-checkbox-box-wrapper {
+	width: 2.5rem;
+}
+* {
+	box-sizing: border-box;
+	-webkit-user-drag: none;
+	user-select: none;
+}
+
+html,
+body,
+#app {
+	margin: 0;
+	padding: 0;
+	width: 100%;
+	height: 100%;
+	font-size: 14px;
+	font-family: Helvetica Neue, Helvetica, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Arial,
+		sans-serif !important;
+	line-height: 1.666;
+  overflow: hidden;
+}
+
+body,
+dd,
+dl,
+dt,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+ol,
+p,
+table,
+td,
+th,
+ul {
+	margin: 0;
+	padding: 0;
+}
+
+img,
+table,
+td,
+th {
+	border: 0;
+}
+
+em,
+i,
+th {
+	font-style: normal;
+	text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+strong,
+th {
+	font-size: 100%;
+	font-weight: 400;
+}
+
+button,
+input,
+select,
+table,
+textarea {
+	margin: 0;
+	font-family: inherit;
+	font-size: 100%;
+}
+
+button,
+input {
+	outline: none;
+}
+
+ol,
+ul {
+	list-style: none;
+}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+caption,
+th {
+	text-align: left;
+}
+
+a {
+	color: #666;
+	text-decoration: none;
+	outline: none;
+	-webkit-tap-highlight-color: transparent;
+}
+
+select {
+	background-color: #fff;
+}
+
+.ol-zoom {
+	display: none;
+}
+
+.error-line-item,
+.error-line {
+	background-color: red;
+	z-index: 999;
+}
+
+.mask-top,
+.mask-left,
+.mask-bottom,
+.mask-right {
+	pointer-events: none;
+	user-select: none;
+}
+
+@import './n-date-time.scss';
+
+// Table
+@import './n-data-table.scss';
+
+// vxe-table
+@import './vxe-table.scss';
+
+// dialog
+@import './n-cart.scss';
+
+// timeLine
+@import './time-line/widgets.css';
+@import './time-line/lighter.css';
+@import './time-line/Timeline.css';
+
+// Animation
+@import './animation/Animation.css';
+@import './animation/lighter.css';
+
+// select
+@import './n-select.scss';
+
+// editor
+@import './editor.scss';
+
+// 工具类
+@import './toolClass.scss';
+
+// 响应式
+@import './media.scss';
+
+// 字体
+@import './font-family.scss';
+
+
+// dialog
+@import './n-dialog.scss';

@@ -1,0 +1,47 @@
+.n-select {
+	.n-base-selection-label {
+		background-color: transparent !important;
+	}
+}
+
+.n-base-selection-label {
+	background-color: transparent !important;
+}
+
+.v-vl-visible-items {
+	background-color: #0e2033 !important;
+
+	.n-base-select-option__content {
+		color: #aeb6bc;
+	}
+}
+
+.n-base-select-menu {
+	background-color: #0e2033 !important;
+}
+
+.n-base-select-option {
+	&:hover {
+		&::before {
+			background-color: #335166 !important;
+		}
+	}
+}
+
+.n-base-select-option--pending {
+	&::before {
+		background-color: #335166 !important;
+	}
+}
+
+.v-binder-follower-content {
+	width: auto !important;
+}
+
+.n-base-select-option__content {
+	font-size: 14px !important;
+}
+
+.n-date-panel-month__text.n-date-panel-month__text--active {
+	background-color: #0e2033 !important;
+}

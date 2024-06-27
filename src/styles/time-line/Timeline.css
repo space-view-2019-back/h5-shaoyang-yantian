@@ -1,0 +1,111 @@
+.cesium-timeline-main {
+  position: relative;
+  left: 0;
+  bottom: 0;
+  overflow: hidden;
+  /* border: solid 1px #888; */
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.cesium-timeline-trackContainer {
+  width: 100%;
+  overflow: auto;
+  /* border-top: solid 1px #888; */
+  position: relative;
+  top: 0;
+  left: 0;
+}
+
+.cesium-timeline-tracks {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.cesium-timeline-needle {
+  position: absolute;
+  left: 0;
+  top: 1.7em;
+  bottom: 0;
+  width: 1px;
+}
+
+.cesium-timeline-bar {
+  position: relative;
+  left: 0;
+  top: 0;
+  overflow: hidden;
+  cursor: pointer;
+  width: 100%;
+  height: 34px;
+  background:  #0a2a4a;
+  z-index: 11;
+}
+
+.cesium-timeline-ruler {
+  /* NOTE: The label and the ruler must use the same font/size */
+  visibility: hidden;
+  white-space: nowrap;
+  font-size: 80%;
+  z-index: -200;
+}
+
+.cesium-timeline-highlight {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: #08f;
+}
+
+.cesium-timeline-ticLabel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  white-space: nowrap;
+  font-size: 12px;
+  color: #eee;
+  
+}
+
+.cesium-timeline-ticMain {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  height: 50%;
+  background: #eee;
+}
+
+.cesium-timeline-ticSub {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  height: 33%;
+  background: #aaa;
+}
+
+.cesium-timeline-ticTiny {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  height: 25%;
+  background: #888;
+}
+
+.cesium-timeline-icon16 {
+  display: block;
+  position: absolute;
+  top: 0;
+  width: 11px;
+  height: 25px;
+  background-image: url("../../assets/images/TimelineIcons.png");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  transform: translateX(0.15rem);
+}
