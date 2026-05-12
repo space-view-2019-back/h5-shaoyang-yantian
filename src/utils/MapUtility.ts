@@ -140,7 +140,7 @@ export default class MapUtility {
 				// center: fromLonLat([106.7561064, 28.85]),
 				center: storeCommon.center,
 				zoom: storeCommon.zoom,
-				maxZoom: 17,
+				maxZoom: 19,
 			}),
 		})
 
@@ -157,6 +157,7 @@ export default class MapUtility {
 			storeCommon.center = this.MapControl?.getView().getCenter()!
 			storeCommon.zoom = this.MapControl?.getView().getZoom()!
 			storeCommon.isShp = storeCommon.zoom < 13
+			console.log(storeCommon.zoom)
 		})
 		//ArcGIS
 		// this.MapControl?.addLayer(
@@ -253,10 +254,10 @@ export default class MapUtility {
 	 */
 	public addXyzLayer(url: string, index?: number): Layer {
 		const xyzLayer = new CanvasTile({
-			maxZoom: 18,
+			maxZoom: 20,
 			source: new XYZ({
 				url: url,
-				maxZoom: 18,
+				maxZoom: 20,
 			}),
 		})
 		if (!index || index < 0) {

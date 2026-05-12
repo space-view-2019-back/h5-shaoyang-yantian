@@ -18,22 +18,16 @@ export default defineConfig({
 		https: false,
 		port: 8002,
 		proxy: {
-			//   '^/baseApi': {
-			//     target: 'http://localhost:2307',
-			//     changeOrigin: true,
-			//     rewrite: (path) => path.replace(/^\/baseApi/, ''),
-			//   },
-			'/bd': {
-				target: 'http://116.205.233.38:7022/bd/',
-				changeOrigin: true,
-				rewrite: (path) => path.replace(/^\/bd/, ''),
-			},
-			'/arcgis': {
-				target: 'http://map.geoq.cn/',
-				changeOrigin: true,
-			},
-			// '/wms': 'http://116.205.233.38:8080/geoserver/foshan/wms',
-			'/api': 'http://qijiang.gisfinal.com/',
+			// '^/geoserver': {
+			// 	target: 'http://116.205.233.38:8099/geoserver/hunanyantian/wms',
+			// 	changeOrigin: true,
+			// 	rewrite: (path) => path.replace(/^\/hunanyantian/, ''),
+			// },
+			// '^/geoserver2': {
+			// 	target: 'https://tiles.qxsjcloud.com/services',
+			// 	changeOrigin: true,
+			// 	rewrite: (path) => path.replace(/^\/geoserver2/, ''),
+			// },
 		},
 	},
 	resolve: {
@@ -65,5 +59,10 @@ export default defineConfig({
 				entryFileNames: `assets/[name].[hash].${new Date().getTime()}.js`,
 			},
 		},
+	},
+
+	define: {
+		// enable hydration mismatch details in production build
+		__VUE_PROD_HYDRATION_MISMATCH_DETAILS__: 'true',
 	},
 })

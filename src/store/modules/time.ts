@@ -1,6 +1,5 @@
 import { defineStore } from 'pinia'
 import { plusDay, accessTimeInAnHour } from '@/utils/Date'
-import { number } from 'echarts'
 
 interface ClockState {
 	currentTime: string
